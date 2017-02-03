@@ -1,6 +1,7 @@
 * [[Home|Home]]
 * [[About|About]]
  * [[Application Permissions|Application_permissions]]
+ * [[Privacy Policy|Privacy_policy]]
 * [[Application screens|Application_screens]]
  * [[Activator|Activator_screen]]
  * [[Editor|Editor_screen]]
